@@ -1,0 +1,367 @@
+/* Local font faces */
+@font-face {
+  font-family: 'Excon';
+  src: url('./assets/fonts/exconFamily/Excon-Thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Excon';
+  src: url('./assets/fonts/exconFamily/Excon-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Excon';
+  src: url('./assets/fonts/exconFamily/Excon-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Excon';
+  src: url('./assets/fonts/exconFamily/Excon-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Excon';
+  src: url('./assets/fonts/exconFamily/Excon-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Excon';
+  src: url('./assets/fonts/exconFamily/Excon-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-Thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-ThinItalic.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-LightItalic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-Italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-MediumItalic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ranade';
+  src: url('./assets/fonts/ranadeFamily/Ranade-BoldItalic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Global design tokens (colors, typography, spacing) */
+:root {
+  --azul-principal-1: rgba(1, 102, 194, 1);
+  --azul-principal-2: rgba(1, 90, 171, 1);
+  --azul-principal-3: rgba(1, 60, 114, 1);
+  --azul-principal0: rgba(1, 120, 228, 1);
+  --azul-principal1: rgba(39, 140, 232, 1);
+  --azul-principal2: rgba(65, 154, 235, 1);
+  --azul-principal3: rgba(128, 187, 241, 1);
+  --azul-secundario-1: rgba(2, 102, 124, 1);
+  --azul-secundario-2: rgba(1, 90, 109, 1);
+  --azul-secundario-3: rgba(1, 60, 73, 1);
+  --azul-secundario0: rgba(2, 120, 146, 1);
+  --azul-secundario1: rgba(40, 140, 162, 1);
+  --azul-secundario2: rgba(65, 154, 173, 1);
+  --azul-secundario3: rgba(128, 187, 200, 1);
+  --azul-secundarioazul-fondo: rgba(232, 243, 246, 1);
+  --body-body-LG-regular-font-family: "Poppins", Helvetica;
+  --body-body-LG-regular-font-size: 18px;
+  --body-body-LG-regular-font-style: normal;
+  --body-body-LG-regular-font-weight: 400;
+  --body-body-LG-regular-letter-spacing: 0px;
+  --body-body-LG-regular-line-height: normal;
+  --body-body-SM-semibold-font-family: "Poppins", Helvetica;
+  --body-body-SM-semibold-font-size: 14px;
+  --body-body-SM-semibold-font-style: normal;
+  --body-body-SM-semibold-font-weight: 600;
+  --body-body-SM-semibold-letter-spacing: 0px;
+  --body-body-SM-semibold-line-height: normal;
+  --border-radius-XS-duplicate: 4px;
+  --bsicosblanco: rgba(255, 255, 255, 1);
+  --bsicosgris-1: rgba(86, 86, 86, 1);
+  --bsicosgris-2: rgba(142, 142, 142, 1);
+  --bsicosgris-3: rgba(244, 244, 244, 1);
+  --bsicosnegro: rgba(0, 0, 0, 1);
+  --captions-caption-semibold-font-family: "Poppins", Helvetica;
+  --captions-caption-semibold-font-size: 12px;
+  --captions-caption-semibold-font-style: normal;
+  --captions-caption-semibold-font-weight: 600;
+  --captions-caption-semibold-letter-spacing: 0px;
+  --captions-caption-semibold-line-height: normal;
+  --cuerpo-font-family: "Ranade", Helvetica;
+  --cuerpo-font-size: 12px;
+  --cuerpo-font-style: normal;
+  --cuerpo-font-weight: 500;
+  --cuerpo-large-font-family: "Ranade", Helvetica;
+  --cuerpo-large-font-size: 18px;
+  --cuerpo-large-font-style: normal;
+  --cuerpo-large-font-weight: 300;
+  --cuerpo-large-letter-spacing: 0px;
+  --cuerpo-large-line-height: normal;
+  --cuerpo-large-m-font-family: "Ranade", Helvetica;
+  --cuerpo-large-m-font-size: 18px;
+  --cuerpo-large-m-font-style: normal;
+  --cuerpo-large-m-font-weight: 500;
+  --cuerpo-large-m-letter-spacing: 0px;
+  --cuerpo-large-m-line-height: normal;
+  --cuerpo-letter-spacing: 0px;
+  --cuerpo-line-height: normal;
+  --cuerpo-small-font-family: "Ranade", Helvetica;
+  --cuerpo-small-font-size: 14px;
+  --cuerpo-small-font-style: normal;
+  --cuerpo-small-font-weight: 300;
+  --cuerpo-small-letter-spacing: 0px;
+  --cuerpo-small-line-height: normal;
+  --cuerpo-small-m-font-family: "Ranade", Helvetica;
+  --cuerpo-small-m-font-size: 14px;
+  --cuerpo-small-m-font-style: normal;
+  --cuerpo-small-m-font-weight: 500;
+  --cuerpo-small-m-letter-spacing: 0px;
+  --cuerpo-small-m-line-height: normal;
+  --cuerpo-standard-font-family: "Ranade", Helvetica;
+  --cuerpo-standard-font-size: 16px;
+  --cuerpo-standard-font-style: normal;
+  --cuerpo-standard-font-weight: 300;
+  --cuerpo-standard-letter-spacing: 0px;
+  --cuerpo-standard-line-height: normal;
+  --cuerpo-standard-m-font-family: "Ranade", Helvetica;
+  --cuerpo-standard-m-font-size: 16px;
+  --cuerpo-standard-m-font-style: normal;
+  --cuerpo-standard-m-font-weight: 500;
+  --cuerpo-standard-m-letter-spacing: 0px;
+  --cuerpo-standard-m-line-height: normal;
+  --encabezados-h1-font-family: "Excon", Helvetica;
+  --encabezados-h1-font-size: 24px;
+  --encabezados-h1-font-style: normal;
+  --encabezados-h1-font-weight: 500;
+  --encabezados-h1-letter-spacing: 0px;
+  --encabezados-h1-light-font-family: "Excon", Helvetica;
+  --encabezados-h1-light-font-size: 24px;
+  --encabezados-h1-light-font-style: normal;
+  --encabezados-h1-light-font-weight: 300;
+  --encabezados-h1-light-letter-spacing: 0px;
+  --encabezados-h1-light-line-height: normal;
+  --encabezados-h1-line-height: normal;
+  --encabezados-h2-font-family: "Excon", Helvetica;
+  --encabezados-h2-font-size: 20px;
+  --encabezados-h2-font-style: normal;
+  --encabezados-h2-font-weight: 500;
+  --encabezados-h2-letter-spacing: 0px;
+  --encabezados-h2-light-font-family: "Excon", Helvetica;
+  --encabezados-h2-light-font-size: 20px;
+  --encabezados-h2-light-font-style: normal;
+  --encabezados-h2-light-font-weight: 300;
+  --encabezados-h2-light-letter-spacing: 0px;
+  --encabezados-h2-light-line-height: normal;
+  --encabezados-h2-line-height: normal;
+  --encabezados-h3-mobile-font-family: "Excon", Helvetica;
+  --encabezados-h3-mobile-font-size: 16px;
+  --encabezados-h3-mobile-font-style: normal;
+  --encabezados-h3-mobile-font-weight: 500;
+  --encabezados-h3-mobile-letter-spacing: 0px;
+  --encabezados-h3-mobile-line-height: normal;
+  --espaciado-space-12: 12px;
+  --espaciado-space-16: 16px;
+  --espaciado-space-2: 2px;
+  --espaciado-space-20: 20px;
+  --espaciado-space-24: 24px;
+  --espaciado-space-32: 32px;
+  --espaciado-space-4: 4px;
+  --espaciado-space-40: 40px;
+  --espaciado-space-48: 48px;
+  --espaciado-space-64: 64px;
+  --espaciado-space-8: 8px;
+  --formularioalerta-mdica: rgba(146, 2, 2, 1);
+  --formularioverde: rgba(16, 146, 2, 1);
+  --oscuro-0: rgba(21, 5, 120, 1);
+  --oscuro-1: rgba(18, 4, 102, 1);
+  --oscuro-2: rgba(16, 4, 90, 1);
+  --oscuro-3: rgba(11, 3, 60, 1);
+  --radio-de-bordes-full: 9999px;
+  --radio-de-bordes-LG: 16px;
+  --radio-de-bordes-MD: 10px;
+  --radio-de-bordes-SM: 6px;
+  --radio-de-bordes-XL: 24px;
+  --radio-de-bordes-XS: 4px;
+  --spacing-space-12-duplicate: 12px;
+  --spacing-space-2-duplicate: 2px;
+  --spacing-space-24-duplicate: 24px;
+  --spacing-space-48-duplicate: 48px;
+  --spacing-space-8-duplicate: 8px;
+  --subtitulos-estandar-font-family: "Ranade", Helvetica;
+  --subtitulos-estandar-font-size: 12px;
+  --subtitulos-estandar-font-style: normal;
+  --subtitulos-estandar-font-weight: 400;
+  --subtitulos-estandar-letter-spacing: 0px;
+  --subtitulos-estandar-line-height: normal;
+  --subtitulos-estandar-m-font-family: "Ranade", Helvetica;
+  --subtitulos-estandar-m-font-size: 12px;
+  --subtitulos-estandar-m-font-style: normal;
+  --subtitulos-estandar-m-font-weight: 500;
+  --subtitulos-estandar-m-letter-spacing: 0px;
+  --subtitulos-estandar-m-line-height: normal;
+  --subtitulos-small-font-family: "Ranade", Helvetica;
+  --subtitulos-small-font-size: 8px;
+  --subtitulos-small-font-style: normal;
+  --subtitulos-small-font-weight: 400;
+  --subtitulos-small-letter-spacing: 0px;
+  --subtitulos-small-line-height: normal;
+  --subtitulos-small-m-font-family: "Ranade", Helvetica;
+  --subtitulos-small-m-font-size: 8px;
+  --subtitulos-small-m-font-style: normal;
+  --subtitulos-small-m-font-weight: 500;
+  --subtitulos-small-m-letter-spacing: 0px;
+  --subtitulos-small-m-line-height: normal;
+  --titulos-excon-2xl-font-family: "Excon", Helvetica;
+  --titulos-excon-2xl-font-size: 48px;
+  --titulos-excon-2xl-font-style: normal;
+  --titulos-excon-2xl-font-weight: 500;
+  --titulos-excon-2xl-letter-spacing: 0px;
+  --titulos-excon-2xl-line-height: normal;
+  --titulos-excon-LG-font-family: "Excon", Helvetica;
+  --titulos-excon-LG-font-size: 28px;
+  --titulos-excon-LG-font-style: normal;
+  --titulos-excon-LG-font-weight: 500;
+  --titulos-excon-LG-letter-spacing: 0px;
+  --titulos-excon-LG-line-height: normal;
+  --titulos-excon-XL-font-family: "Excon", Helvetica;
+  --titulos-excon-XL-font-size: 36px;
+  --titulos-excon-XL-font-style: normal;
+  --titulos-excon-XL-font-weight: 500;
+  --titulos-excon-XL-letter-spacing: 0px;
+  --titulos-excon-XL-line-height: normal;
+
+  --mono: ui-monospace, Consolas, monospace;
+
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base layout */
+#root {
+  min-height: 100svh;
+}
+
+/* Base typography */
+body {
+  margin: 0;
+  background: var(--bsicosblanco);
+  color: var(--bsicosnegro);
+  font-family: var(--cuerpo-standard-font-family);
+  font-size: var(--cuerpo-standard-font-size);
+  font-weight: var(--cuerpo-standard-font-weight);
+  font-style: var(--cuerpo-standard-font-style);
+  letter-spacing: var(--cuerpo-standard-letter-spacing);
+  overflow-x: hidden;
+}
+
+h1 {
+  font-family: var(--titulos-excon-2xl-font-family);
+  font-size: var(--titulos-excon-2xl-font-size);
+  font-weight: var(--titulos-excon-2xl-font-weight);
+  font-style: var(--titulos-excon-2xl-font-style);
+  letter-spacing: var(--titulos-excon-2xl-letter-spacing);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+/* Inline code styling */
+code {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--bsicosnegro);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--bsicosgris-3);
+}
