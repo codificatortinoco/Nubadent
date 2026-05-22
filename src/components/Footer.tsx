@@ -1,6 +1,9 @@
 import linkedinIcon from '../assets/icons/linkedinIcon.png'
 import instagramIcon from '../assets/icons/instagramIcon.png'
 import tiktokIcon from '../assets/icons/tiktokIcon.png'
+import phoneIcon from '../assets/icons/phoneIcon.png'
+import mailIcon from '../assets/icons/mailIcon.png'
+import addressIcon from '../assets/icons/addressIcon.png'
 import { useEmailSignup } from '../hooks/useEmailSignup'
 
 // Footer includes a secondary signup form plus contact and social links.
@@ -55,15 +58,24 @@ export function Footer({ signupRedirectUrl, linkedinUrl, instagramUrl, tiktokUrl
         <div className="footerCol">
           <p className="footerTitle">Información de contacto</p>
           <ul className="footerList">
-            <li>+57 311 394 9939</li>
-            <li>info@nubadent.co</li>
+            <li className="footerListItem">
+              <img className="footerListIcon" src={phoneIcon} alt="" aria-hidden="true" />
+              <span className="footerListText">+57 311 394 9939</span>
+            </li>
+            <li className="footerListItem">
+              <img className="footerListIcon" src={mailIcon} alt="" aria-hidden="true" />
+              <span className="footerListText">info@nubadent.co</span>
+            </li>
           </ul>
         </div>
 
-        <div className="footerCol">
+        <div className="footerCol footerColLocation">
           <p className="footerTitle">Ubicación y oficina</p>
           <ul className="footerList">
-            <li>Cra 52 #82-2 63 BAQ-COL</li>
+            <li className="footerListItem">
+              <img className="footerListIcon" src={addressIcon} alt="" aria-hidden="true" />
+              <span className="footerListText">Cra 52 #82-2 63 BAQ-COL</span>
+            </li>
           </ul>
         </div>
 
