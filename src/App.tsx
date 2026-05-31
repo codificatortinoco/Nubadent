@@ -1,10 +1,12 @@
 import './App.css'
 import blueLogo from './assets/images/blueLogo.png'
 import desktopScreens from './assets/images/desktopScreens.png'
+import { useEffect, useState } from 'react'
 import { Footer } from './components/Footer'
 import { FaqSection } from './components/FaqSection'
 import { NavBar } from './components/NavBar'
 import { SignUpSection } from './components/SignUpSection'
+import { TermsPage } from './components/TermsPage'
 
 // Redirect targets used by the landing page CTAs.
 const SIGNUP_REDIRECT_URL = 'https://app.nubadent.com/register'
@@ -15,6 +17,29 @@ const INSTAGRAM_URL = 'https://www.instagram.com/nubalab.cloud?igsh=emwwZTExOGpx
 const TIKTOK_URL = 'https://www.tiktok.com/@nubalab.cloud?_r=1&_t=ZS-96YoYLZnRGp'
 
 function App() {
+  const [hash, setHash] = useState(() => window.location.hash)
+
+  useEffect(() => {
+    const onHashChange = () => setHash(window.location.hash)
+    window.addEventListener('hashchange', onHashChange)
+    return () => window.removeEventListener('hashchange', onHashChange)
+  }, [])
+
+  const isTermsPage = hash === '#/terminos' || hash === '#/terms'
+
+  if (isTermsPage) {
+    return (
+      <TermsPage
+        logoSrc={blueLogo}
+        registerRedirectUrl={SIGNUP_REDIRECT_URL}
+        footerSignupRedirectUrl={FOOTER_SIGNUP_REDIRECT_URL}
+        linkedinUrl={LINKEDIN_URL}
+        instagramUrl={INSTAGRAM_URL}
+        tiktokUrl={TIKTOK_URL}
+      />
+    )
+  }
+
   return (
     <div className="landing">
       {/* Top navigation with logo + login CTA */}
